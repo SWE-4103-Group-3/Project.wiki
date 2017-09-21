@@ -31,7 +31,7 @@ Plan first. Code second.
 No executive decisions. Democracy, not communism.
 
 ## Rule 8: Code Quality
-Don't push up s***. Write well structured, clean code with good unit tests.
+Don't push up :poop:. Write well structured, clean code with good unit tests.
 
 ## Rule 9: Development Environment
 JetBrains IDE
