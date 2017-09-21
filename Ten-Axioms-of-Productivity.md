@@ -1,9 +1,6 @@
 ## Preface
 This document outlines the ten processes that our team has agreed upon to stay productive.
 
-## Contents:
-- 
-
 ## Rule 1: Prioritize Skill Development
 While this is not a typical guideline for development teams, since this project is primarily a learning activity, we will always aim to reward decisions which help team members to learn new concepts or tools.
 
