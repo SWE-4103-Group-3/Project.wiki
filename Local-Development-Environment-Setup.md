@@ -1,12 +1,12 @@
 1. Install Intellij
-Go here: https://www.jetbrains.com/student/ and sign up with your UNB email, once verified you should be able to download all or some of the Jetbrains software suite
+* Go here: https://www.jetbrains.com/student/ and sign up with your UNB email, once verified you should be able to download all or some of the Jetbrains software suite
 
 2. Create a new project with the "Check out from version control" and select the GitHub option
 3. Click the "create api token" and login
 4. Hit next and select the SWE-4103-Group-3 repo and select clone
 5. Checkout the correct branch if you're not already on it
-The "Develop" branch is probably what you want.
-You may be able to do so in Intellij itself, or you could do so from Git Bash (see https://stackoverflow.com/questions/1783405/how-do-i-check-out-a-remote-git-branch)
+* The "Develop" branch is probably what you want.
+* You may be able to do so in Intellij itself, or you could do so from Git Bash (see https://stackoverflow.com/questions/1783405/how-do-i-check-out-a-remote-git-branch)
 
 6. You will probably need to add the JDK (Java Development Kit) as the project SDK if Intellij can't find it (should be a yellow warning bar near the top of the editor, you'll have to manually find the file on your computer and point Intellij to the correct location)
 7. Attempt to build the project (Select "Build Project") from the top menu
