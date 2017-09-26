@@ -11,7 +11,7 @@ You may be able to do so in Intellij itself, or you could do so from Git Bash (s
 6. You will probably need to add the JDK (Java Development Kit) as the project SDK if Intellij can't find it &nbsp; (should be a yellow warning bar near the top of the editor, you'll have to manually find the file on your computer and point Intellij to the correct location)
 7. Attempt to build the project (Select "Build Project") from the top menu
 8. Attempt to run the project by opening TrackerApplication.java and right clicking inside the editor and selecting run. If this option does not appear, you may need the following extra steps:
-<div class="margin-left:15px>
+<div class="margin-left:15px">
 Open the "View" menu from the top toolbar
 Click the "maven projects" button, the
 Click the "Reimport all Maven Projects" button at the top of the maven projects view
