@@ -13,8 +13,8 @@
 8. Attempt to run the project by opening TrackerApplication.java and right clicking inside the editor and selecting run. If this option does not appear (and likely won't on windows machines), you may need the following extra steps:
 
 * Open the "View" menu from the top toolbar
-* Click the "maven projects" button
-* Click the "Reimport all Maven Projects" button at the top of the maven projects view 
+* Click the "Maven Projects" button in the "Tool Windows" drawer
+* Click the "Reimport all Maven Projects" button at the top of the maven projects view (top left button that looks like a refresh symbol)
 * Windows firewall may ask for permission to let maven through, as maven is trying to download things off the internet
 * Click allow on any prompts windows gives you 
 * Let maven download the items and build
