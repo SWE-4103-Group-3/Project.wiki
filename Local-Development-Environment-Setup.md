@@ -12,12 +12,12 @@ You may be able to do so in Intellij itself, or you could do so from Git Bash (s
 7. Attempt to build the project (Select "Build Project") from the top menu
 8. Attempt to run the project by opening TrackerApplication.java and right clicking inside the editor and selecting run. If this option does not appear (and likely won't on windows machines), you may need the following extra steps:
 
-8a. Open the "View" menu from the top toolbar
-8b. Click the "maven projects" button
-8c. Click the "Reimport all Maven Projects" button at the top of the maven projects view 
-8d. Windows firewall will probably get mad because maven is trying to download stuff
-8e. Click allow on any prompts windows gives you 
-8e. Let maven download the items and build
-8f. Attempt to run the project once again
+* Open the "View" menu from the top toolbar
+* Click the "maven projects" button
+* Click the "Reimport all Maven Projects" button at the top of the maven projects view 
+* Windows firewall will probably get mad because maven is trying to download stuff
+* Click allow on any prompts windows gives you 
+* Let maven download the items and build
+* Attempt to run the project once again
 
 You should now be able to verify if the project is running by navigating to localhost:8080 via your browser's URL bar. If you see some text and not an error message, you've performed the setup correctly.
