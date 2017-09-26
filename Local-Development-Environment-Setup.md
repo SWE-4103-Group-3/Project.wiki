@@ -15,7 +15,7 @@
 * Open the "View" menu from the top toolbar
 * Click the "maven projects" button
 * Click the "Reimport all Maven Projects" button at the top of the maven projects view 
-* Windows firewall will probably get mad because maven is trying to download stuff
+* Windows firewall may ask for permission to let maven through, as maven is trying to download things off the internet
 * Click allow on any prompts windows gives you 
 * Let maven download the items and build
 * Attempt to run the project once again
