@@ -9,6 +9,7 @@
 * You may be able to do so in Intellij itself, or you could do so from Git Bash (see https://stackoverflow.com/questions/1783405/how-do-i-check-out-a-remote-git-branch)
 
 6. You will probably need to add the JDK (Java Development Kit) as the project SDK if Intellij can't find it (should be a yellow warning bar near the top of the editor, you'll have to manually find the file on your computer and point Intellij to the correct location)
+* If you've never compiled/ ran java code on this machine then you may have to download it. Google "Java SDK <Your OS> install" to install it, and after installing point Intellij to wherever you installed it to
 7. Attempt to build the project (Select "Build Project") from the top menu
 8. Attempt to run the project by opening TrackerApplication.java and right clicking inside the editor and selecting run. If this option does not appear (and likely won't on windows machines), you may need the following extra steps:
 
