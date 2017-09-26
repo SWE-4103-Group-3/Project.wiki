@@ -1,7 +1,6 @@
 ## Preface
 
 ## Contents:
-- [Preface]()
 - [The Repository]()
 - [Creating Issues]()
 - [Fixing an Issue]()
