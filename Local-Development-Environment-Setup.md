@@ -1,4 +1,5 @@
 ## Installing IntelliJ IDE
+<img src="https://pbs.twimg.com/profile_images/803204448675856388/6eqoPNuy.jpg" width="128" align="right" />
 JetBrains offers their complete development suite to students free of charge. Navigate to https://www.jetbrains.com/student/ and sign up with your UNB email. Once verified you will have access to the JetBrains suite. Download and install the IntelliJ Idea IDE.
 
 ## Setting up the Project
