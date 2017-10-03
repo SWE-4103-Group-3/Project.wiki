@@ -5,6 +5,7 @@
     - [API](https://github.com/SWE-4103-Group-3/Project/wiki/API)
 - Workflow:
     - [Ten Axioms of Productivity](https://github.com/SWE-4103-Group-3/Project/wiki/Ten-Axioms-of-Productivity)
+    - [Workflow](https://github.com/SWE-4103-Group-3/Project/wiki/Workflow)
     - [Deployment](https://github.com/SWE-4103-Group-3/Project/wiki/Deployment)
 - Product Information:
     - [PO Meetings](https://github.com/SWE-4103-Group-3/Project/wiki/PO-Meetings)
