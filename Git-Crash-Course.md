@@ -28,12 +28,20 @@ MASTER    <------------------o-------------------o------>
 ```
 In the diagram above, commits are represented by `o` in the branches. A commit is an individual piece of work. It's a bit like a milestone--when a small piece of the task is completed.
 
-
 ## Installing Git on your Machine
+If you're using UNIX, you're in luck! Git come pre-installed on macOS most distributions of Linux. Type `git --version` to check if you have Git installed.
+
+Git does not come pre-installed on Windows (big surprise...), so you will need to install it. [Git Bash](https://git-for-windows.github.io/) is a great option; it emulates a UNIX shell environment so you don't need to use Windows commands. You can also download a version of Git [here](https://git-scm.com/download/win) that you can use in the Command Prompt. There are also graphical Git clients, a quick google search will show a number of them.
 
 ## Git Setup (Login)
+Let's get you setup to use Git. First, you need to identify yourself. When you first install Git, it's important to set your user name and email address because every commit uses this information. In the terminal:
+```
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
+```
 
 ## Cloning the Repository
+
 
 ## Useful Git Commands
 
