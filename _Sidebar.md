@@ -2,6 +2,7 @@
 - Knowledge Base:
     - [Git Crash Course](https://github.com/SWE-4103-Group-3/Project/wiki/Git-Crash-Course)
     - [Local Development Environment Setup]()
+    - [Database Setup for Windows](https://github.com/SWE-4103-Group-3/Project/wiki/Database-Setup-for-Windows)
     - [API](https://github.com/SWE-4103-Group-3/Project/wiki/API)
 - Workflow:
     - [Ten Axioms of Productivity](https://github.com/SWE-4103-Group-3/Project/wiki/Ten-Axioms-of-Productivity)
