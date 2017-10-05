@@ -9,6 +9,7 @@
     - [Ten Axioms of Productivity](https://github.com/SWE-4103-Group-3/Project/wiki/Ten-Axioms-of-Productivity)
     - [Workflow](https://github.com/SWE-4103-Group-3/Project/wiki/Workflow)
     - [Deployment](https://github.com/SWE-4103-Group-3/Project/wiki/Deployment)
+    - [Code Style and Conventions](https://github.com/SWE-4103-Group-3/Project/wiki/Code-Style-and-Conventions)
 - Product Information:
     - [PO Meetings](https://github.com/SWE-4103-Group-3/Project/wiki/PO-Meetings)
     - [Release History](https://github.com/SWE-4103-Group-3/Project/wiki/Release-History)
