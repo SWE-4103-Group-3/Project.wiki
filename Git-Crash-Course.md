@@ -102,15 +102,15 @@ Stashing allows you to save your current unstaged changes and bring your branch 
 #### git reset
 Git reset is used to unstage files or remove commits.
 - Undo `git add`:
-    - git add .
-    - git reset -- file.html (unstage single file, or)
-    - git reset              (to unstage all)
+    - `git add .`
+    - `git reset -- file.html` (unstage single file, or)
+    - `git reset`              (to unstage all)
 - Undo most recent commit:
-    - git commit -a -m "commit message"
-    - git reset --soft HEAD^ (undo commit that is at the tip of the branch)
-    - git commit -a -m "new commit message"
+    - `git commit -a -m "commit message"`
+    - `git reset --soft HEAD^` (undo commit that is at the tip of the branch)
+    - `git commit -a -m "new commit message"`
 - Undo a commit permanently:
-    - git reset --hard HEAD~2 (destroy the last two commits, i.e. HEAD and HEAD^)
+    - `git reset --hard HEAD~2` (destroy the last two commits, i.e. HEAD and HEAD^)
 
 #### git log
 Show the history of all branches and their commits.
