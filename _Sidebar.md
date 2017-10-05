@@ -2,7 +2,7 @@
 - Knowledge Base:
     - [Git Crash Course](https://github.com/SWE-4103-Group-3/Project/wiki/Git-Crash-Course)
     - [Local Development Environment Setup](https://github.com/SWE-4103-Group-3/Project/wiki/Local-Development-Environment-Setup)
-    - [Database Setup for Windows](https://github.com/SWE-4103-Group-3/Project/wiki/Database-Setup-for-Windows)
+    - [Database Setup](https://github.com/SWE-4103-Group-3/Project/wiki/Database-Setup-for-Windows)
     - [API](https://github.com/SWE-4103-Group-3/Project/wiki/API)
     - [Troubleshooting Issues](https://github.com/SWE-4103-Group-3/Project/wiki/Troubleshooting-Issues)
 - Workflow:
