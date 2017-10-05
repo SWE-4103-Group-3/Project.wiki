@@ -4,6 +4,7 @@
     - [Local Development Environment Setup]()
     - [Database Setup for Windows](https://github.com/SWE-4103-Group-3/Project/wiki/Database-Setup-for-Windows)
     - [API](https://github.com/SWE-4103-Group-3/Project/wiki/API)
+    - [Troubleshooting Issues](https://github.com/SWE-4103-Group-3/Project/wiki/Troubleshooting-Issues)
 - Workflow:
     - [Ten Axioms of Productivity](https://github.com/SWE-4103-Group-3/Project/wiki/Ten-Axioms-of-Productivity)
     - [Workflow](https://github.com/SWE-4103-Group-3/Project/wiki/Workflow)
