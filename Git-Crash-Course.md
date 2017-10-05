@@ -40,7 +40,7 @@ A Git repository is also split into four levels. Each level represents a state o
 - The local is your copy of the repository. No one else will see this except you.
 - The remote is the public repository. Everyone sees the same remote.
 
-So, evidently, moving changes from one workspace to another will involve passing from workspace1 > staging1 > local1 > remote > local2 > staging2 > workspace2. It is also important to node that all communication must pass through the remote repository. 
+So, evidently, moving changes from one workspace to another will involve passing from workspace1 > staging1 > local1 > remote > local2 > staging2 > workspace2. It is also important to note that all communication must pass through the remote repository. 
 
 ## Installing Git on your Machine
 If you're using UNIX, you're in luck! Git come pre-installed on macOS most distributions of Linux. Type `git --version` to check if you have Git installed.
