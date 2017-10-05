@@ -1,15 +1,18 @@
 ## Preface
-A good understanding of Git is an incredibly valuable tool for anyone working amongst a group on a single project. At first, learning how to use Git will appear quite complicated and difficult to grasp, but it is actually quite simple and easy to understand. Git is a version control system that allows multiple developers to contribute to a project simultaneously on a project. It is a command-line application with a set of commands to manipulate commits and branches (explained below). This tutorial will help you get started, and in no time you will be a Git Ninja!
+A good understanding of Git is an incredibly valuable tool for anyone working amongst a group on a single project. At first, learning how to use Git will appear quite complicated and difficult to grasp, but it is actually quite simple and easy to understand.
+
+Git is a version control system that allows multiple developers to contribute to a project simultaneously on a project. It is a command-line application with a set of commands to manipulate commits and branches (explained below). This tutorial will help you get started, and in no time you will be a Git Ninja!
 
 ## Contents:
-- [How Git Works]()
-- [Installing Git on your Machine]()
-- [Git Setup (Login)]()
-- [Cloning the Repository]()
-- [Useful Git Commands]()
-- [Git Faux Pas]()
+- [How Git Works](https://github.com/SWE-4103-Group-3/Project/wiki/Git-Crash-Course/how-git-works)
+- [Installing Git on your Machine](https://github.com/SWE-4103-Group-3/Project/wiki/Git-Crash-Course/installing-git-on-your-machine)
+- [Git Setup (Login)](https://github.com/SWE-4103-Group-3/Project/wiki/Git-Crash-Course/git-setup-login)
+- [Cloning the Repository](https://github.com/SWE-4103-Group-3/Project/wiki/Git-Crash-Course/cloning-the-repository)
+- [Useful Git Commands](https://github.com/SWE-4103-Group-3/Project/wiki/Git-Crash-Course/useful-git-commands)
+- [Git Faux Pas](https://github.com/SWE-4103-Group-3/Project/wiki/Git-Crash-Course/git-faux-pas)
 
 ## How Git Works
+### Branching and Commits
 One of Git's biggest advantages is its branching capabilities. This allows someone to branch off of the master branch (where the production-quality code remains) and work on a feature or fix independently of the rest of the project. Once they finish their work, they can merge the branch back into the master branch with the click of a button.
 ```
 FEATURE              o-----o-o---------o-----o
@@ -28,7 +31,16 @@ MASTER    <------------------o-------------------o------>
 ```
 In the diagram above, commits are represented by `o` in the branches. A commit is an individual piece of work. It's a bit like a milestone--when a small piece of the task is completed.
 
-### Other stuff
+### Workspace, Staging, Local, and Remote
+<img src="http://blog.podrezo.com/wp-content/uploads/2014/09/git-operations.png" align="right" width="512" />
+A Git repository is also split into four levels. Each level represents a state of the codebase. Each state is isolated from each other, but git commands allow you to transfer data between them.
+
+- The workspace is the folder on your computer. This is where all the work happens.
+- The staging area is where changed files are placed before making a commit. It allows you to essentially select only the files you want committed.
+- The local is your copy of the repository. No one else will see this except you.
+- The remote is the public repository. Everyone sees the same remote.
+
+So, evidently, moving changes from one workspace to another will involve passing from workspace1 > staging1 > local1 > remote > local2 > staging2 > workspace2. It is also important to node that all communication must pass through the remote repository. 
 
 ## Installing Git on your Machine
 If you're using UNIX, you're in luck! Git come pre-installed on macOS most distributions of Linux. Type `git --version` to check if you have Git installed.
