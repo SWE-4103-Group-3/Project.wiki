@@ -36,7 +36,7 @@ Next, you will need to configure the MySQL Server:
 You should be using the latest version of the develop branch for this tutorial.
    - From MySQL Workbench, click 'Database' from the toolbar and click 'Connect to Database'
    - Leave fields at default values, and click 'Ok', you will then be prompted to enter the root password you created during the installer
-   - In the Query box, type the command 'CREATE DATABASE db_example;' and execute the command (lightning bolt icon)
+   - In the Query box, type the command `CREATE DATABASE db_example;` and execute the command (lightning bolt icon)
    - In the output box, you should see a message that the command was successful
 
 In `application.properties`, you will need to set the `spring.jpa.hibernate.ddl-auto` property to `create` the first time you launch the application, but after that you will want to set it to `update` so it doesn't wipe the db each time you launch.
