@@ -12,5 +12,5 @@ Having issues? Have you sorted out an issue that you feel others would benefit f
 > 	<artifactId>commons-lang3</artifactId>
 > 	<version>3.6</version>
 > </dependency>
-> ```</br>
+> ```
 > Assuming Apache Commons is using SemVer, using 3.6 in place of 3.1 should not cause any issues.
