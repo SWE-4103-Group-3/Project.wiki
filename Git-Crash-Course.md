@@ -85,11 +85,35 @@ You want to make a commit! Awesome! Here's how you do it:
 #### git push
 Once you make a commit, you will need to push your changes to the server to make it visible to the world. Once you push, your branch and commit(s) will be visible to others.
 - `git push branch-name` or `git push origin HEAD`: Push your branch upstream. You can use either version; using origin HEAD simply means you are pushing the tip (HEAD) your branch to the same name on the server.
-- `git push origin -f branch-name` or `git push origin --force branch-name` or `git push origin +branch-name`: :heavy_exclamation_mark: :heavy_exclamation_mark: :heavy_exclamation_mark: BE CAREFUL: This is a scary command, and you should only use it if you really know what you are doing. It essentially overwrites the branch you specified on the server with your local copy of the branch. :heavy_exclamation_mark: :heavy_exclamation_mark: :heavy_exclamation_mark:
+- `git push origin -f branch-name` or `git push origin +branch-name`: <sub>:heavy_exclamation_mark: :heavy_exclamation_mark: :heavy_exclamation_mark: **BE CAREFUL: This is a scary command, and you should only use it if you really know what you are doing. It essentially overwrites the branch you specified on the server with your local copy of the branch.** :heavy_exclamation_mark: :heavy_exclamation_mark: :heavy_exclamation_mark:</sub>
 
 #### git rebase
+<img src="https://i.stack.imgur.com/5yRg3.png" align="right" width="256" />
+Say you are working on a feature branch `SWE-feature` off of `develop`. You are modifying a method called `bobsYourUncle()`. You change a line in the method and make a commit (without pushing), but another person working on another branch changes that same line first and his changes are eventually merged into develop. When you try to push, you will be stopped because there are merge conflicts. To resolve these conflicts, you will need to perform a rebase.
+
+If you are in this situation, I suggest reading tutorials on how to resolve merge conflicts, or get help from someone with experience.
+
 #### git stash
+Stashing allows you to save your current unstaged changes and bring your branch back to an unmodified state. When you stash, your changes are pushed onto a stack. This is especially useful if you need to quickly switch to another branch without having to commit your incomplete changes.
+- `git stash`: stash your unstaged changes.
+- `git stash pop`: unstash your changes.
+- `git stash drop`: drop your stashed changes. Careful, you will lose your changes!
+
 #### git reset
+Git reset is used to unstage files or remove commits.
+- Undo `git add`:
+    - git add .
+    - git reset -- file.html (unstage single file, or)
+    - git reset              (to unstage all)
+- Undo most recent commit:
+    - git commit -a -m "commit message"
+    - git reset --soft HEAD^ (undo commit that is at the tip of the branch)
+    - git commit -a -m "new commit message"
+- Undo a commit permanently:
+    - git reset --hard HEAD~2 (destroy the last two commits, i.e. HEAD and HEAD^)
+
 #### git log
+Show the history of all branches and their commits.
 
 ## Git Faux Pas
+Git is awesome, but it can be dangerous. We have all heard horror stories of new co-op students in the work force destroying a codebase after accidentally running a command they weren't sure about (have you seen [this reddit page](https://www.reddit.com/r/git/comments/6tl7zu/your_git_horror_stories/)?). Make sure you understand what you are doing before you do it. Double check. Triple check. Quattuordecuple check. The standard commands (`git add, git commit, git push, git pull, git checkout, git branch`) are all mostly harmless, so don't let git scare you. Having an understanding of what is going on under the hood will be a great way to make sure mistakes don't happen.
