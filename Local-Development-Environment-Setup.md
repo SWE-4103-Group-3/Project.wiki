@@ -3,24 +3,21 @@
 JetBrains offers their complete development suite to students free of charge. Navigate to https://www.jetbrains.com/student/ and sign up with your UNB email. Once verified you will have access to the JetBrains suite. Download and install the IntelliJ Idea IDE.
 
 ## Setting up the Project
-- Create a new project with the "Check out from version control" and select the GitHub option
-- Click the "create api token" and login
-- Hit next and select the SWE-4103-Group-3 repo and select clone
-- Checkout the correct branch if you're not already on it
-- The "Develop" branch is probably what you want.
-- You may be able to do so in Intellij itself, or you could do so from Git Bash (see https://stackoverflow.com/questions/1783405/how-do-i-check-out-a-remote-git-branch)
+First, you want to create a new project with `Check out from version control` and select the GitHub option. Click `Create API Token` and login using your GitHub credentials. Hit next, select the `SWE-4103-Group-3` repository, select `Clone`.
 
-- You will probably need to add the JDK (Java Development Kit) as the project SDK if Intellij can't find it (should be a yellow warning bar near the top of the editor, you'll have to manually find the file on your computer and point Intellij to the correct location)
-- If you've never compiled/ ran java code on this machine then you may have to download it. Google "Java SDK <Your OS> install" to install it, and after installing point Intellij to wherever you installed it to
-- Attempt to build the project (Select "Build Project") from the top menu
-- Attempt to run the project by opening TrackerApplication.java and right clicking inside the editor and selecting run. If this option does not appear (and likely won't on windows machines), you may need the following extra steps:
+Checkout the correct branch, if you're not already on it. The `develop` branch is probably what you want. You may be able to do so in IntelliJ itself, or you could do so from Git Bash. (see [this Stack Overflow article](https://stackoverflow.com/questions/1783405/how-do-i-check-out-a-remote-git-branch)).
 
-- Open the "View" menu from the top toolbar
-- Click the "Maven Projects" button in the "Tool Windows" drawer
-- Click the "Reimport all Maven Projects" button at the top of the maven projects view (top left button that looks like a refresh symbol)
+You will probably need to add the JDK (Java Development Kit) as the project SDK if IntelliJ can't find it. There would be a yellow warning bar near the top of the editor. You have to manually find the file on your computer and point IntelliJ to the correct location. If you've never compiled/run Java code on this machine then you may have to download it. Google `Java SDK <Your OS> install` to install it, and after installing point IntelliJ to wherever you installed it to
+
+Attempt to build the project by selecting `Build Project` from the top menu. If you do not have MySQL installed, follwow [this wiki](https://github.com/SWE-4103-Group-3/Project/wiki/Database-Setup-for-Windows). If you have MySQL installed and configured correctly, you can now attempt to run the project by opening `TrackerApplication.java` and right clicking inside the editor and selecting run. If this option does not appear (and likely won't on windows machines), you may need the following extra steps:
+- Open the `View` menu from the top toolbar
+- Click the `Maven Projects` button in the `Tool Windows` drawer
+- Click the `Reimport all Maven Projects` button at the top of the maven projects view (top left button that looks like a refresh symbol)
 - Windows firewall may ask for permission to let maven through, as maven is trying to download things off the internet
 - Click allow on any prompts windows gives you 
 - Let maven download the items and build
 - Attempt to run the project once again
 
-You should now be able to verify if the project is running by navigating to localhost:8080 via your browser's URL bar. If you see some text and not an error message, you've performed the setup correctly.
+You should now be able to verify if the project is running by navigating to `localhost:8080` via your browser's URL bar.
+
+## Using ngrok
