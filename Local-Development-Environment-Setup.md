@@ -21,3 +21,30 @@ Attempt to build the project by selecting `Build Project` from the top menu. If 
 You should now be able to verify if the project is running by navigating to `localhost:8080` via your browser's URL bar.
 
 ## Using ngrok
+ngrok is an awesome tool that allows you to expose your local server to the internet. This can be useful for product demos or in cases where you need to test the application as if it were hosted publicly. You can download it [here](https://ngrok.com/download).
+
+After the installation, unzip the downloaded file. In the terminal or command prompt, navigate to the file and run the following command:
+```
+ngrok http 8080
+```
+
+When you start ngrok, it will display a UI in your terminal with the public URL of your tunnel and other status and metrics information about connections made over your tunnel.
+
+```
+ngrok by @inconshreveable
+  
+Tunnel Status                 online
+Version                       2.0/2.0
+Web Interface                 http://127.0.0.1:4040
+Forwarding                    http://92832de0.ngrok.io -> localhost:80
+Forwarding                    https://92832de0.ngrok.io -> localhost:80
+  
+Connnections                  ttl     opn     rt1     rt5     p50     p90
+                              0       0       0.00    0.00    0.00    0.00
+```
+
+Anyone who can guess your tunnel URL can access your local web server unless you protect it with a password. You can make your tunnels secure with the -auth switch. This enforces HTTP Basic Auth on all requests with the username and password you specify as an argument.
+
+```
+ngrok http -auth="username:password" 8080
+```
