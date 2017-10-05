@@ -28,6 +28,8 @@ MASTER    <------------------o-------------------o------>
 ```
 In the diagram above, commits are represented by `o` in the branches. A commit is an individual piece of work. It's a bit like a milestone--when a small piece of the task is completed.
 
+### Other stuff
+
 ## Installing Git on your Machine
 If you're using UNIX, you're in luck! Git come pre-installed on macOS most distributions of Linux. Type `git --version` to check if you have Git installed.
 
@@ -41,8 +43,53 @@ $ git config --global user.email johndoe@example.com
 ```
 
 ## Cloning the Repository
+If you have already set up your development environment through IntelliJ using the `Checkout From Version Control` option, then you can skip this section. Otherwise, you will need to clone the repository to your local machine. Fortunately, this is a very easy process.
 
+Open the terminal (or Git Bash if using Windows) and navigate to the folder `~/IdeaProjects/`. Now, run the following command: `git clone https://github.com/SWE-4103-Group-3/Project.git`.
+
+This should create a new child directory `Project`. Now navigate to the project folder. From here, you are able to run your git commands.
+
+If the clone didn't work, try using the `Checkout From Version Control` option in IntelliJ.
 
 ## Useful Git Commands
+#### git status
+Shows the status of your current branch. It will tell you which files you have modified, which files are stages for commit and which files are not. This command is particularly useful in combination with `git add` when you only want to commit certain files.
+
+#### git branch
+Shows a list of your local branches. You can also add these options to do other branch-related things:
+- `-d or --delete`: Delete a branch. e.g. `git branch -d feature-branch-name`
+- `-D`: Force delete a branch. This is used when you want to delete a branch that has changes that weren't pushed to the server. e.g. `git branch -D feature-branch-name`
+- `-a or --all`: Display all local and remote-tracking branches.
+
+#### git fetch
+Fetches branches from the server, along with their history and information. You can also use `git fetch origin` to update your remote-tracking branches.
+
+#### git checkout
+This command has a few functions. It can be used to create a new branch off of the current branch, it can be used to checkout a branch from the server, or switch to another branch.
+- `git checkout develop`: you will use this a lot. It will switch you from whatever branch you are currently in to the `develop` branch. If you have changes in your current branch, you will need to either stash them or undo your changes before you switch branches.
+- `git checkout branch-on-server`: If you want to work on another persons branch (assuming they already pushed their branch to the server), you can use this command to create a copy of the branch on your local machine. You will need to do `git fetch` first to grab the information about the branch.
+- `git checkout -b new-branch-name`: create a new branch off of the current branch. If you are in `develop`, this will create a new branch from develop.
+
+#### git add
+You made changes to your branch, and you want to stage your changes for committing. You will need to add them. There are two ways to do this:
+- `git add /filepath/file.f`: this will add the single file.
+- `git add .`: this will add all the changed files. Be careful here; make sure you aren't adding unwanted changes by reviewing your changes using `git status`.
+
+#### git commit
+You want to make a commit! Awesome! Here's how you do it:
+- `git commit`: This will make a commit of the files you have staged using `git add`, and will open a VIM editor to enter your commit message.
+- `git commit -a`: This will make a commit of add changed files, and will open a VIM editor to enter your commit message. This is the same as doing `git add .` and `git commit`.
+- `git commit -m "commit message"`: Skip the VIM editor and put your entire message in the command line!
+- `git commit -a -m "commit message"`: Combine all of it together! Fab.
+
+#### git push
+Once you make a commit, you will need to push your changes to the server to make it visible to the world. Once you push, your branch and commit(s) will be visible to others.
+- `git push branch-name` or `git push origin HEAD`: Push your branch upstream. You can use either version; using origin HEAD simply means you are pushing the tip (HEAD) your branch to the same name on the server.
+- `git push origin -f branch-name` or `git push origin --force branch-name` or `git push origin +branch-name`: :heavy_exclamation_mark: :heavy_exclamation_mark: :heavy_exclamation_mark: BE CAREFUL: This is a scary command, and you should only use it if you really know what you are doing. It essentially overwrites the branch you specified on the server with your local copy of the branch. :heavy_exclamation_mark: :heavy_exclamation_mark: :heavy_exclamation_mark:
+
+#### git rebase
+#### git stash
+#### git reset
+#### git log
 
 ## Git Faux Pas
