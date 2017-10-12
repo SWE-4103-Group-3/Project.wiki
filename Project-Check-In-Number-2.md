@@ -58,6 +58,7 @@ A task is complete when the following conditions are satisfied:
 
 ## Evaluation of the progress made during the first sprint
 
+We feel as if we delivered most of what we had planned on. Unfortantually, we didn't get everything that we built tested in time. We will use the experience gained from this first sprint to better manage expectations for the second sprint. 
 
 ## What Comes Next
 planned functionality for.
