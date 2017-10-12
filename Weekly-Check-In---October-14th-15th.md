@@ -1,11 +1,10 @@
 ## Formatting: 
 #### "Name" 
-Write what you have done so far. Treat it similar to a standup. Answer the three questions.
-#### What I've completed: 
+##### What I've completed: 
 (If not completed, write "what I've been doing" instead)
-#### What I'm going to do next: 
+##### What I'm going to do next: 
 (If you haven't completed yet, state the next few steps you'll be taking to get you closer to completion)
-#### What's causing delays:
+##### What's causing delays:
 State anything that's been a hindrance. 
 
 ## General rules:
