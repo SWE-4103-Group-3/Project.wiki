@@ -12,6 +12,6 @@
     - [Code Style and Conventions](https://github.com/SWE-4103-Group-3/Project/wiki/Code-Style-and-Conventions)
 - Product Information:
     - [PO Meetings](https://github.com/SWE-4103-Group-3/Project/wiki/PO-Meetings)
-    - [Project Feedback Check-In 1](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Feedback-Check-In)
-    - [Project Feedback Check-In 2](https://github.com/SWE-4103-Group-3/Project/wiki/Peoject-Check-In---Number-2)
+    - [Project Check-In 1](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Feedback-Check-In)
+    - [Project Check-In 2](https://github.com/SWE-4103-Group-3/Project/wiki/Peoject-Check-In---Number-2)
     - [Release History](https://github.com/SWE-4103-Group-3/Project/wiki/Release-History)
