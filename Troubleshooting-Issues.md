@@ -14,3 +14,6 @@ Having issues? Have you sorted out an issue that you feel others would benefit f
 > </dependency>
 > ```
 > Assuming Apache Commons is using SemVer, using 3.6 in place of 3.1 should not cause any issues.
+
+## Unable to execute schema management to JDBC target .... when trying to start server
+> The way our Hibernate works, whenever you switch to a branch that has any potential schema changes, you should set your `spring.jpa.hibernate.ddl-auto=` property to "create" in order to get the changes, otherwise it might fail to launch repeatedly. After running it once in create mode, you can change it back to update.
