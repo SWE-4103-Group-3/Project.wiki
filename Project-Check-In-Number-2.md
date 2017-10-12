@@ -38,3 +38,8 @@ Links to the weekly updates can be found on the Home page of the wiki.
 
 
 ## What Comes Next
+planned functionality for.
+- taking attendance
+- authentication
+- choosing a seat
+- creating/editing/deleting courses
