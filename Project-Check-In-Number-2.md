@@ -1,22 +1,22 @@
 ## Updates to team members and/or roles.
-•	Jaret Griggs: 10%; Scrum Master, Documentation, Liason
-•	Michael Walz: 10%; Product Owner, Front End Developer
-•	Dylan Steen: 10%; full stack Developer
-•	Brandon Richardson: 10%; Back End Developer, Documentation, GitHub Coordination
-•	Clay Foreman: 10%; Full Stack Developer
-•	Jacob Smith: 10%; Back End Developer
-•	Joshua Kirby: 10%; Back End Developer, GitHub Coordination
-•	Mackenzie Jones: 10%; Front-End Developer
-•	Mackenzie Toner: 10%; Full Stack Developer
-•	Brooks Conklin: 10%; Documentation, Testing
+- Jaret Griggs: 10%; Scrum Master, Documentation, Liason
+- Michael Walz: 10%; Product Owner, Front End Developer
+- Dylan Steen: 10%; full stack Developer
+- Brandon Richardson: 10%; Back End Developer, Documentation, GitHub Coordination
+- Clay Foreman: 10%; Full Stack Developer
+- Jacob Smith: 10%; Back End Developer
+- Joshua Kirby: 10%; Back End Developer, GitHub Coordination
+- Mackenzie Jones: 10%; Front-End Developer
+- Mackenzie Toner: 10%; Full Stack Developer
+- Brooks Conklin: 10%; Documentation, Testing
 
 
 
 ## Updates to technologies we are using to help organize your team, keep information flowing, maintain a working version of each release, track progress, etc.
 We are using the same technologies as before. However, we are trying to encourage more communication.
-•	GitHub for source management, documentation, issue tracking, team/organizational management
-•	Travis CI for continuous integration
-•	Slack for team communication
+- GitHub for source management, documentation, issue tracking, team/organizational management
+- Travis CI for continuous integration
+- Slack for team communication
 
 
 ## Updates to the process rules the team has established. 
