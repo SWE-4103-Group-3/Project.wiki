@@ -1,7 +1,22 @@
 ## Updates to team members and/or roles.
+•	Jaret Griggs: 10%; Scrum Master, Documentation, Liason
+•	Michael Walz: 10%; Product Owner, Front End Developer
+•	Dylan Steen: 10%; full stack Developer
+•	Brandon Richardson: 10%; Back End Developer, Documentation, GitHub Coordination
+•	Clay Foreman: 10%; Full Stack Developer
+•	Jacob Smith: 10%; Back End Developer
+•	Joshua Kirby: 10%; Back End Developer, GitHub Coordination
+•	Mackenzie Jones: 10%; Front-End Developer
+•	Mackenzie Toner: 10%; Full Stack Developer
+•	Brooks Conklin: 10%; Documentation, Testing
+
 
 
 ## Updates to technologies we are using to help organize your team, keep information flowing, maintain a working version of each release, track progress, etc.
+We are using the same technologies as before. However, we are trying to encourage more communication.
+•	GitHub for source management, documentation, issue tracking, team/organizational management
+•	Travis CI for continuous integration
+•	Slack for team communication
 
 
 ## Updates to the process rules the team has established. 
@@ -32,6 +47,13 @@ Links to the weekly updates can be found on the Home page of the wiki.
 [Our full list of rules can be found here](https://github.com/SWE-4103-Group-3/Project/wiki/Ten-Axioms-of-Productivity)
 
 ## The Definition of done, Highlighting any changes.
+A task is complete when the following conditions are satisfied:
+•	Task is implemented, following appropriate style conventions
+•	Changes are rigorously tested (unit and/or regression)
+•	Changes are reviewed by at least two developers who have not contributed to the task
+•	Changes are merged into master branch
+•	Changes are documented
+•	Release branch is deployed to the public
 
 
 ## Evaluation of the progress made during the first sprint
