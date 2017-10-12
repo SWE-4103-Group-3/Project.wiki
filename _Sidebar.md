@@ -7,6 +7,7 @@
     - [Troubleshooting Issues](https://github.com/SWE-4103-Group-3/Project/wiki/Troubleshooting-Issues)
 - Workflow:
     - [Ten Axioms of Productivity](https://github.com/SWE-4103-Group-3/Project/wiki/Ten-Axioms-of-Productivity)
+    - [Defenition Of Done](https://github.com/SWE-4103-Group-3/Project/wiki/Definition-Of-Done)
     - [Workflow](https://github.com/SWE-4103-Group-3/Project/wiki/Workflow)
     - [Deployment](https://github.com/SWE-4103-Group-3/Project/wiki/Deployment)
     - [Code Style and Conventions](https://github.com/SWE-4103-Group-3/Project/wiki/Code-Style-and-Conventions)
