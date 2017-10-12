@@ -20,7 +20,7 @@
 #### Relates to rule four but is its own entity.
 - On the weekends, update the appropriate place in the wiki to show what you’re doing.
 - Reporting that you haven't done anything is just as valid as reporting what you've done. 
-Here is where it's located (Make this a link later -jaret)
+Links to the weekly updates can be found on the Home page of the wiki.
 
 
 ### Rule 5: Stand-Ups
