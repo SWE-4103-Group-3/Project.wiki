@@ -1,12 +1,12 @@
 ## Updates to team members and/or roles.
 - Jaret Griggs: 10%; Scrum Master, Documentation, Liason
-- Michael Walz: 10%; Product Owner, Front End Developer
-- Dylan Steen: 10%; full stack Developer
-- Brandon Richardson: 10%; Back End Developer, Documentation, GitHub Coordination
+- Michael Walz: 10%; Product Owner, Full Stack Developer
+- Dylan Steen: 10%; Full Stack Developer
+- Brandon Richardson: 10%; Full Stack Developer, Documentation, GitHub Coordination
 - Clay Foreman: 10%; Full Stack Developer
-- Jacob Smith: 10%; Back End Developer
-- Joshua Kirby: 10%; Back End Developer, GitHub Coordination
-- Mackenzie Jones: 10%; Front-End Developer
+- Jacob Smith: 10%; Full Stack Developer
+- Joshua Kirby: 10%; Full Stack Developer, GitHub Coordination
+- Mackenzie Jones: 10%; Full Stack Developer
 - Mackenzie Toner: 10%; Full Stack Developer
 - Brooks Conklin: 10%; Documentation, Testing
 
@@ -25,11 +25,12 @@ We are using the same technologies as before. However, we are trying to encourag
 - Upon creation of a pull request, reviewers should be assigned as applicable. 
 - Reviews assigned to you should be done within three days. (Unless in the case the thing being reviewed is too large, in which case a time limit will be suggested upon assignment)
 
-### Rule 4: Meeting and Discussion Attendance
+### Rule 4: Communication
 #### Changed from:
 - Make an effort to attend team meetings and discussions. Stay active in the development process. Don't go off the grid!
 #### To:
 - Make an effort to attend team meetings and discussions. If you can’t go, mention it on slack. Answer the three questions; what you’ve been doing, what you’re planning on doing, what is in your way.
+- More communication with client, keep information flowing and ask questions!
 
 ### Rule 4.5: Weekly Check-ins
 #### Relates to rule four but is its own entity.
