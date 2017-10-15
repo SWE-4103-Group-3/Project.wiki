@@ -63,4 +63,4 @@ When using our AssertJ, we always follow the same general format: `assertThat(so
 
 ## What to take away from all these words
 
-- Testing in SpringBoot is streamlined, especially with the technologies we're using. Everyone should be able to follow examples and plug their own desired functionality with little effort. Follow the examples and ask teammates for help and it should come easily.
+Testing in SpringBoot is streamlined, especially with the technologies we're using. Everyone should be able to follow examples and plug their own desired functionality with little effort. Follow the examples and ask teammates for help and it should come easily.
