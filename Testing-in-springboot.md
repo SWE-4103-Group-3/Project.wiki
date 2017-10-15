@@ -51,7 +51,7 @@ With our springboot tests, we're concerned with the correct functionality of the
         // Uh oh, we didn't expect this. We need to fail the test because something is wrong
         test.fail(); 
     }  ```
-
+```
 - So we would often do something like: `assertTrue(num1 = num2)` or `assertNull(myNullObj)` etc., and we are provided these methods by *JUint*, a popular java testing framework. However, we're using another tool on top of this called *AssertJ*. AssertJ makes our assertions even more human readable. Let's compare: 
 
 -AssertJ : `assertThat(someObject).isEqualTo(someOtherObject);`
