@@ -16,10 +16,10 @@
 ## Updates - October 14th/15th:
 #### Brandon Richardson
 > ##### What I've completed: 
-> Reviewed [SWE22](https://github.com/SWE-4103-Group-3/Project/pull/48), merged
-> Reviewed [SWE52](https://github.com/SWE-4103-Group-3/Project/pull/53), merged
-> Reviewed [SWE8](https://github.com/SWE-4103-Group-3/Project/pull/45)
+> - Reviewed [SWE22](https://github.com/SWE-4103-Group-3/Project/pull/48), merged
+> - Reviewed [SWE52](https://github.com/SWE-4103-Group-3/Project/pull/53), merged
+> - Reviewed [SWE8](https://github.com/SWE-4103-Group-3/Project/pull/45)
 > ##### What I'm working on: 
-> Implementing [SWE50](https://github.com/SWE-4103-Group-3/Project/issues/50)
+> - Implementing [SWE50](https://github.com/SWE-4103-Group-3/Project/issues/50)
 > ##### What's causing delays:
 > Had some trouble with configuring the Controllers properly. Met with Jacob today, and we made a massive amount of progress. Just sorting out a couple of issues, and then going to create a PR by the end of the week.
