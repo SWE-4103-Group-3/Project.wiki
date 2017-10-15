@@ -32,8 +32,8 @@ Lets introduce this with an example.
         this.mockMvc.perform(get("/thisdoesnotexist"))
                 .andDo(print())
                 .andExpect(status().is(404));
-    }```
-
+    }
+    ```
 In the above example, we can see we use the mockMvc class to start a chain of methods. We call the mockMvc's `perform` method, passing as a parameter the "Request Template". The Request template is simple in this case, and consists of two parts. What kind of HTTP request method we want to use, ([More info here])(https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods) and what URI (path) the request should hit. Don't get caught up in the somewhat strange Java syntax here, we only need to know how to use what we're given and not the underlying code structure. So here we will use the HTTP request method "GET" and the path "/thisdoesnotexist". As you can guess, that path isn't a real one for anything in our application. So great, we have our request set up. But if we just perform our action and then nothing, we haven't really tested anything. We made sure our application didn't crash or throw an exception because if it did the test would be automatically failed, but we need to expect something to make sure that it actually does do something and that something is what we want. We will take an intermittent step here and chain on the `andDo(print())` call, to print out to the console what's happening so we can see what's going on for debugging purposes when/if the test fails. But next we will tell the test what it should get. In this case since our mapping doesn't actually exist, we tell the test to ` .andExpect(status().is(404))` which is exactly what it reads like in plain English, expect a status of 404, or not found. If the status that was returned is indeed 404, the test passes. If not, it fails
 
 ###  **TL;DR?**
@@ -45,7 +45,8 @@ In the above example, we can see we use the mockMvc class to start a chain of me
 We often want to tell Spring "Make sure this condition is true. If it isn't, there's something wrong so the test should fail."
 - We use assertions to do this. Assertions are a simple concept, and compact this one statement into one more human readable form:
 
-``` if (condition == true) {
+``` 
+    if (condition == true) {
         // The result we expected is here! everything is ok, keep going
     } else {
         // Uh oh, we didn't expect this. We need to fail the test because something is wrong
