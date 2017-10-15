@@ -42,7 +42,7 @@ In the above example, we can see we use the mockMvc class to start a chain of me
 - You then need to tell Spring what you expect to happen, and if it does the test will pass.
 
 ## Assertions
-- We often want to tell Spring "Make sure this condition is true. If it isn't, there's something wrong so the test should fail."
+We often want to tell Spring "Make sure this condition is true. If it isn't, there's something wrong so the test should fail."
 - We use assertions to do this. Assertions are a simple concept, and compact this one statement into one more human readable form:
 
 ``` if (condition == true) {
@@ -52,13 +52,13 @@ In the above example, we can see we use the mockMvc class to start a chain of me
         test.fail(); 
     }  ```
 ```
-- So we would often do something like: `assertTrue(num1 = num2)` or `assertNull(myNullObj)` etc., and we are provided these methods by **JUint**, a popular java testing framework. However, we're using another tool on top of this called **AssertJ**. AssertJ makes our assertions even more human readable. Let's compare: 
+So we would often do something like: `assertTrue(num1 = num2)` or `assertNull(myNullObj)` etc., and we are provided these methods by **JUint**, a popular java testing framework. However, we're using another tool on top of this called **AssertJ**. AssertJ makes our assertions even more human readable. Let's compare: 
 
 -AssertJ : `assertThat(someObject).isEqualTo(someOtherObject);`
 
 -JUnit : `assertEquals(someObject, someOtherObject);`
 
-- When using our AssertJ, we always follow the same general format: `assertThat(something).isSomething` or `assertThat(something).hasSomething` or `assertThat(something).doesNotHaveSomething`, etc.  
+When using our AssertJ, we always follow the same general format: `assertThat(something).isSomething` or `assertThat(something).hasSomething` or `assertThat(something).doesNotHaveSomething`, etc.  
 
 ## What to take away from all these words
 
