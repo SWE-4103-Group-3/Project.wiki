@@ -8,7 +8,7 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-tes
 
 ## What are we testing?
 
-With our springboot tests, we're concerned with the correct functionality of the code and configuration files we ourselves have written and it's correctness. One such test would be in the data layer, making sure our schema is setup right, making sure we can Create, Read, Update & Delete all entities, etc. Beyond that we have the actual Java code itself. We want to look at the functions we have created and how we can test them. I don't believe we need to test the getter and setter methods in each class, so we can ignore all entity classes. Our repository classes just extend existing code written by the authours of springboot and others, and we can assume they are tested well so we don't have to test those. So next, we have our controller methods. This is the bulk of our server-side testing. We want to make sure when hit some page, we get back an expected response from the server, and that when we submit some data it will get correctly saved. Those kinds of tests will be most common in our test suite, however they will not be the only type.
+With our springboot tests, we're concerned with the correct functionality of the code and configuration files we ourselves have written and it's correctness. One such test would be in the data layer, making sure our schema is setup right, making sure we can Create, Read, Update & Delete all entities, etc. Beyond that we have the actual Java code itself. We want to look at the functions we have created and how we can test them. I don't believe we need to test the getter and setter methods in each class, so we can ignore all entity classes. Our repository classes just extend existing code written by the authours of springboot and others, and we can assume they are tested well so we don't have to test those. So next, we have our controller methods. This is the bulk of our server-side testing. We want to make sure when hit some page, we get back an expected response from the server, and that when we submit some data it will get correctly saved. Those kinds of tests will be most common in our test suite, however they will not be the only type. The idea is, ** every single request mapping should have at least one test that hits it, multiple if there is complicated logic in the mapping **
 
 ## The Springboot testing framework
 
@@ -51,7 +51,7 @@ We often want to tell Spring "Make sure this condition is true. If it isn't, the
     } else {
         // Uh oh, we didn't expect this. We need to fail the test because something is wrong
         test.fail(); 
-    }  ```
+    }  
 ```
 So we would often do something like: `assertTrue(num1 = num2)` or `assertNull(myNullObj)` etc., and we are provided these methods by **JUint**, a popular java testing framework. However, we're using another tool on top of this called **AssertJ**. AssertJ makes our assertions even more human readable. Let's compare: 
 
