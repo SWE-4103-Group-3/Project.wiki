@@ -55,9 +55,9 @@ We often want to tell Spring "Make sure this condition is true. If it isn't, the
 ```
 So we would often do something like: `assertTrue(num1 = num2)` or `assertNull(myNullObj)` etc., and we are provided these methods by **JUint**, a popular java testing framework. However, we're using another tool on top of this called **AssertJ**. AssertJ makes our assertions even more human readable. Let's compare: 
 
--JUnit : `assertEquals(someObject, someOtherObject);`
+- JUnit : `assertEquals(someObject, someOtherObject);`
 
--AssertJ : `assertThat(someObject).isEqualTo(someOtherObject);`
+- AssertJ : `assertThat(someObject).isEqualTo(someOtherObject);`
 
 When using our AssertJ, we always follow the same general format: `assertThat(something).isSomething` or `assertThat(something).hasSomething` or `assertThat(something).doesNotHaveSomething`, etc.  
 
