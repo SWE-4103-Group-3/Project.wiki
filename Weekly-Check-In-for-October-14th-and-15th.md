@@ -14,7 +14,7 @@
 - And finally, Talk to your Scrum Master if there's anything serious going on. They're here to help re-assign work and resolve conflicts.
 
 ## Updates - October 14th/15th:
-> #### Brandon Richardson
+#### Brandon Richardson
 > ##### What I've completed: 
 > Reviewed [SWE22](https://github.com/SWE-4103-Group-3/Project/pull/48), merged
 > Reviewed [SWE52](https://github.com/SWE-4103-Group-3/Project/pull/53), merged
