@@ -29,7 +29,7 @@ If you are running a recent version of IntelliJ Idea (I am using 2017.2.4), it i
 Host: localhost
 Port: 3306
 Database: db_example
-User: pringuser
+User: springuser
 Password: password
 ```
 - If at the bottom, a small message is shown to download something, do it!
