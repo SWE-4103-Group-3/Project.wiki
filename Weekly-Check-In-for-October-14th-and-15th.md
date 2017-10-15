@@ -31,4 +31,12 @@
 > ##### What I'm working on: 
 > - not yet started anything 
 > ##### What's causing delays:
-> I'm going to be studying for a midterm in Algorithm Design on Wednesday. 
+> I'm going to be studying for a midterm in Algorithm Design on Wednesday.
+
+#### Jacob Smith 
+> ##### What I've completed: 
+> I fixed a few authentication bugs, students or instructors can now login & signup
+> ##### What I'm working on:  
+> Currently, I'm modifying the url structure for pages. A users homepage will be `/{username}`. This is what I'm going to do next.
+> ##### What's causing delays:
+> There is a weird bug where a controller serves html instead of static resources. This is caused by the way Spring handles requests and it isn't entirely clear how to fix this issue
