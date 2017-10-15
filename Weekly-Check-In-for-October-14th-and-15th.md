@@ -23,3 +23,12 @@
 > - Implementing [SWE50](https://github.com/SWE-4103-Group-3/Project/issues/50)
 > ##### What's causing delays:
 > Had some trouble with configuring the Controllers properly. Met with Jacob today, and we made a massive amount of progress. Just sorting out a couple of issues, and then going to create a PR by the end of the week.
+
+#### Jaret Griggs
+> ##### What I've completed: 
+> - Added Check-In number 2 to the Wiki
+> - added this page to the Wiki
+> ##### What I'm working on: 
+> - not yet started anything 
+> ##### What's causing delays:
+> I'm going to be studying for a midterm in Algorithm Design on Wednesday. 
