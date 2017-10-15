@@ -20,6 +20,22 @@ Attempt to build the project by selecting `Build Project` from the top menu. If 
 
 You should now be able to verify if the project is running by navigating to `localhost:8080` via your browser's URL bar.
 
+## Establishing Connection to Database Through IntelliJ
+If you are running a recent version of IntelliJ Idea (I am using 2017.2.4), it is possible to connect your IDE to your database to easily manage your schemas and data. To do this, follow these steps:
+- On the right hand side of your IDE, you should see a a tab for `Database`. If you don't see it, navigate to `View > Tool Windows > Database`. This will display a tool window docked to the right of your editor window.
+- To connect to your MySQL database, click the green + symbol at the top of the tool window. Then select `Data Scource > MySQL`.
+- In the `Data Sources and Drivers` window that is shown, use the following fields:
+```
+Host: localhost
+Port: 3306
+Database: db_example
+User: pringuser
+Password: password
+```
+- If at the bottom, a small message is shown to download something, do it!
+
+Voila! Should be all set up!
+
 ## Using ngrok
 ngrok is an awesome tool that allows you to expose your local server to the internet. This can be useful for product demos or in cases where you need to test the application as if it were hosted publicly. You can download it [here](https://ngrok.com/download).
 
