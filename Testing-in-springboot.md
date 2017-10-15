@@ -18,7 +18,7 @@ Thankfully, Springboot provides us with lots of tools to do our testing. One of 
 
 The way we denote a test, beside it being inside of our `TrackerApplicationTests` class, is with the `@Test` annotation. Putting this annotation above a method tells Spring that this is a test, and therefore it should be able to be ran on it's own, as well as added to the "all test" suite, which runs all of the tests with the aforementioned annotation. Other methods in the class without this application will not be invoked unless called in a method with the @Test annotation (these are often convenience methods to save repeating lines of code).
 
-## How To name a test
+## How to name a test
 
 Conventions lead to a consistent code style, which benefits developers by allowing them to settle in to an expected pattern for reading and writing code. Here we will always use a convention to name our tests: what do we expect to happen or what should happen. For example, if you're writing a test to instantiate some object in Java and then save it in the database, you should name it something like `shouldSaveMyObjectToDatabase` or something similar, and stick to this general theme no matter what you're testing.
 
