@@ -1,11 +1,11 @@
 ## Formatting: 
 #### "Name" 
-##### What I've completed: 
-(If not completed, write "what I've been doing" instead)
-##### What I'm going to do next: 
-(If you haven't completed yet, state the next few steps you'll be taking to get you closer to completion)
-##### What's causing delays:
-State anything that's been a hindrance. 
+> ##### What I've completed: 
+> (If not completed, write "what I've been doing" instead)
+> ##### What I'm going to do next: 
+> (If you haven't completed yet, state the next few steps you'll be taking to get you closer to completion)
+> ##### What's causing delays:
+> State anything that's been a hindrance. 
 
 ## General rules:
 - Give as much detail as possible but be concise, just as you would in a stand-up
@@ -14,12 +14,12 @@ State anything that's been a hindrance.
 - And finally, Talk to your Scrum Master if there's anything serious going on. They're here to help re-assign work and resolve conflicts.
 
 ## Updates - October 14th/15th:
-#### Brandon Richardson
-##### What I've completed: 
-Reviewed [SWE22](https://github.com/SWE-4103-Group-3/Project/pull/48), merged
-Reviewed [SWE52](https://github.com/SWE-4103-Group-3/Project/pull/53), merged
-Reviewed [SWE8](https://github.com/SWE-4103-Group-3/Project/pull/45)
-##### What I'm working on: 
-Implementing [SWE50](https://github.com/SWE-4103-Group-3/Project/issues/50)
-##### What's causing delays:
-Had some trouble with configuring the Controllers properly. Met with Jacob today, and we made a massive amount of progress. Just sorting out a couple of issues, and then going to create a PR by the end of the week.
+> #### Brandon Richardson
+> ##### What I've completed: 
+> Reviewed [SWE22](https://github.com/SWE-4103-Group-3/Project/pull/48), merged
+> Reviewed [SWE52](https://github.com/SWE-4103-Group-3/Project/pull/53), merged
+> Reviewed [SWE8](https://github.com/SWE-4103-Group-3/Project/pull/45)
+> ##### What I'm working on: 
+> Implementing [SWE50](https://github.com/SWE-4103-Group-3/Project/issues/50)
+> ##### What's causing delays:
+> Had some trouble with configuring the Controllers properly. Met with Jacob today, and we made a massive amount of progress. Just sorting out a couple of issues, and then going to create a PR by the end of the week.
