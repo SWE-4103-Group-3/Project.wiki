@@ -74,11 +74,11 @@ This tag loads and renders a template with the current context (ie. it has acces
 {% include 'bar.twig' %}
 ```
 ```html
-# bar.html
+# bar.twig
 <h1>Bar</h1>
 ```
 `foo.twig` renders to
-```
+```html
 <h1>Foo</h1>
 <h1>Bar</h1>
 ```
