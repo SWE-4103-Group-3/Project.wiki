@@ -41,11 +41,11 @@
 > ##### What's causing delays:
 > There is a weird bug where a controller serves html instead of static resources. This is caused by the way Spring handles requests and it isn't entirely clear how to fix this issue
 
-#### Jacob Smith 
+#### Dylan Steen
 > ##### What I've completed: 
 > Wrote a new how to test with springboot page
 > Cleaned up and continued working on "Instructors add courses" PR
 > ##### What I'm working on:  
-> Embedding the "add course" form into the instructor view
+> Embedding the "add course" form into the instructor view (with Mackenzie Jones)
 > ##### What's causing delays:
 > Having the form be it's own twig file that is included in another page is causing issues with the fact that both of them extend the same thing, and the css/js files seem to be fighting with eachother. 
