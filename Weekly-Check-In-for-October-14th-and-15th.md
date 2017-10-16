@@ -49,3 +49,11 @@
 > Embedding the "add course" form into the instructor view (with Mackenzie Jones)
 > ##### What's causing delays:
 > Having the form be it's own twig file that is included in another page is causing issues with the fact that both of them extend the same thing, and the css/js files seem to be fighting with eachother. 
+
+#### Mac Jones
+> ##### What I've completed: 
+> Worked with Dyaln Steen clean up and continue working on [SWE8](https://github.com/SWE-4103-Group-3/Project/pull/45)
+> ##### What I'm working on:  
+> Worked with Dyaln Steen embedding the "add course" form into the instructor view
+> ##### What's causing delays:
+> We're "having the form be it's own twig file that is included in another page is causing issues with the fact that both of them extend the same thing, and the css/js files seem to be fighting with eachother."
