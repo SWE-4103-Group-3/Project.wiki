@@ -44,7 +44,7 @@
 #### Dylan Steen
 > ##### What I've completed: 
 > Wrote a new how to test with springboot page
-> Cleaned up and continued working on "Instructors add courses" PR
+> Cleaned up and continued working on [SWE8](https://github.com/SWE-4103-Group-3/Project/pull/45)
 > ##### What I'm working on:  
 > Embedding the "add course" form into the instructor view (with Mackenzie Jones)
 > ##### What's causing delays:
