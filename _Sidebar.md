@@ -20,3 +20,4 @@
     - [Release History](https://github.com/SWE-4103-Group-3/Project/wiki/Release-History)  
 - Weekly Updates:
     - [October 14th/15th](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-October-14th-and-15th)
+    - [October 21st/22nd](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-October-21th-and-22th)
