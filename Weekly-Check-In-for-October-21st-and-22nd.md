@@ -13,4 +13,4 @@
 - Remember that it's not a waste of time to state that you haven't completed or been working on anything. Everybody is busy with classes and it's possible some work may need to be shifted. 
 - And finally, Talk to your Scrum Master if there's anything serious going on. They're here to help re-assign work and resolve conflicts.
 
-## Updates - October 21th/22th:
+## Updates - October 21st/22nd:
