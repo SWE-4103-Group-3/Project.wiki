@@ -1,9 +1,13 @@
-## Views
+## Views & Forms
 - GET `/`: The index page
-- GET `/student`: The student home page
-- GET `/instructor`: The instructor home page
-- GET `/instructor/{courseName}/{courseSection}`: Course view that has a section
-- GET `/instructor/{courseName}`: Course view that has no section
+- GET '/signup': The index page
+- POST `/signup`: Sign up as a student or instructor
+- POST `/`: Log into the application
+- POST `/login/success`: Url which redirects you to your dashboard after you successfully login
+- GET `/{username}`: The dashboard homepage
+- GET `/{username}/{courseName}/{courseSection}`: Course view that has more than one section
+- GET `/{username}/{courseName}`: Course view that has one or no sections
+- POST `/course`: Location to post to with a course form
 
 ## REST
 - GET `/courses`: Retrieves all of the courses
