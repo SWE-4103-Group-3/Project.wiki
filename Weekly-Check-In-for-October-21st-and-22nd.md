@@ -42,4 +42,4 @@
 > Finished up [SWE8](https://github.com/SWE-4103-Group-3/Project/pull/45)
 > Started looking into how to deploy to DigitalOcean and started a [Deployment Guide](https://github.com/SWE-4103-Group-3/Project/wiki/Deployment-Guide)
 > ##### What's causing delays:
-> Midterms :(
+> Midterms :( And I also had to do my seminar for this course. Should have some more time now that those things are mostly done.
