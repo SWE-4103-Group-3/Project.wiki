@@ -1,0 +1,27 @@
+### Overview
+This marks the first public release of the attendance tracker project for SWE4103 Group 3
+
+### Release Information:
+Release: Release Version 2.0
+Code Name: ???
+Release Date: 26/10/2017
+Contributors: - 
+
+### Issues Addressed:
+#### Features:
+- https://github.com/SWE-4103-Group-3/Project/issues/4
+- https://github.com/SWE-4103-Group-3/Project/issues/36
+- https://github.com/SWE-4103-Group-3/Project/issues/35
+- https://github.com/SWE-4103-Group-3/Project/issues/22
+- https://github.com/SWE-4103-Group-3/Project/issues/7
+- https://github.com/SWE-4103-Group-3/Project/issues/8
+- https://github.com/SWE-4103-Group-3/Project/issues/19
+- https://github.com/SWE-4103-Group-3/Project/issues/50
+    - https://github.com/SWE-4103-Group-3/Project/issues/42 (child of issue 50)
+    - https://github.com/SWE-4103-Group-3/Project/issues/17 (child of issue 50)
+
+#### Improvements:
+- https://github.com/SWE-4103-Group-3/Project/issues/51 (OMIT)
+#### Bug Fixes:
+- https://github.com/SWE-4103-Group-3/Project/issues/39
+- https://github.com/SWE-4103-Group-3/Project/issues/52
