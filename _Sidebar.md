@@ -22,3 +22,4 @@
 - Weekly Updates:
     - [October 14th/15th](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-October-14th-and-15th)
     - [October 21st/22nd](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-October-21st-and-22nd)
+    - [October 28th/29th](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-October-28th-and-29th)
