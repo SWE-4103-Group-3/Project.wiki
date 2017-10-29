@@ -14,3 +14,11 @@
 - And finally, Talk to your Scrum Master if there's anything serious going on. They're here to help re-assign work and resolve conflicts.
 
 ## Updates - October 28th/29th:
+#### Brandon Richardson
+> ##### What I've completed:
+> - Reviewed [SWE54](https://github.com/SWE-4103-Group-3/Project/pull/65), merged
+> - Completed work on [SWE55](https://github.com/SWE-4103-Group-3/Project/pull/66), waiting for reviews
+> ##### What I'm working on: 
+> - Nothing at the moment, going to start work on another issue with Clay soon.
+> ##### What's causing delays:
+> Nothing at the moment :)
