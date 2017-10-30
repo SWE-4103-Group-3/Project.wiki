@@ -57,3 +57,11 @@
 > - Reviewing [SWE55](/SWE-4103-Group-3/Project/pull/66)
 > ##### What's causing delays:
 > Other course material & helping run haunted house
+
+#### Michael Walz
+> ##### What I've completed:
+> - Nothing since the last stand up.
+> ##### What I'm working on: 
+> - Reviewing [SWE55](/SWE-4103-Group-3/Project/pull/66),  currently reaching out to Dr. MacIsaac.
+> ##### What's causing delays:
+> Was away this weekend, but no longer blocked.
