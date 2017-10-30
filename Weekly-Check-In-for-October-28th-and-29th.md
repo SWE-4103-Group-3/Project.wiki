@@ -26,7 +26,7 @@
 
 #### Jaret Griggs
 > ##### What I've completed:
-> - Created the page for Project Check in 3 and updated
+> - Created the page for Project Check in 3 and updated it with the info submitted.
 > ##### What I'm working on: 
 > - Trying to round up people's updates.
 > ##### What's causing delays:
