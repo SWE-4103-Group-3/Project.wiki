@@ -65,3 +65,11 @@
 > - Reviewing [SWE55](/SWE-4103-Group-3/Project/pull/66),  currently reaching out to Dr. MacIsaac.
 > ##### What's causing delays:
 > Was away this weekend, but no longer blocked.
+
+#### "Joshua Kirby" 
+> ##### What I've completed: 
+> Set up a time to work with Jacob Smith
+> ##### What I'm working on: 
+> Student View of the project
+> ##### What's causing delays:
+> Papers and projects starting to be due
