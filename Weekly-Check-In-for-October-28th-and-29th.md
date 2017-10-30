@@ -31,3 +31,12 @@
 > - Trying to round up people's updates.
 > ##### What's causing delays:
 > - It's only 8 am. ;)
+
+
+#### Mackenzie Toner
+> ##### What I've completed:
+> - Nothing at the moment, going to be working on my assigned issues within the next few days
+> ##### What I'm working on: 
+> - Nothing at the moment, going to start working very soon.
+> ##### What's causing delays:
+> - Other courses preventing me from starting this sprint :-(
