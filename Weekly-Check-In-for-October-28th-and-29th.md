@@ -40,3 +40,12 @@
 > - Nothing at the moment, going to start working very soon.
 > ##### What's causing delays:
 > - Other courses preventing me from starting this sprint :-(
+
+
+#### Brooks Conklin
+> ##### What I've completed:
+> - Nothing, going to be working with Mackenzie on assigned issues.
+> ##### What I'm working on: 
+> - Validating rows and columns, as well as Dr. MacIsaac's changes.
+> ##### What's causing delays:
+> - Was working on 4th year project + Midterm study
