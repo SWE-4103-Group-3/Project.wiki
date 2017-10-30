@@ -49,3 +49,11 @@
 > - Validating rows and columns, as well as Dr. MacIsaac's changes.
 > ##### What's causing delays:
 > - Was working on 4th year project + Midterm study
+
+#### Jacob Smith
+> ##### What I've completed:
+> - Nothing since the last stand up
+> ##### What I'm working on: 
+> - Reviewing [SWE55](/SWE-4103-Group-3/Project/pull/66)
+> ##### What's causing delays:
+> Other course material & helping run haunted house
