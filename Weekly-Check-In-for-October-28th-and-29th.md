@@ -22,3 +22,12 @@
 > - Nothing at the moment, going to start work on another issue with Clay soon.
 > ##### What's causing delays:
 > Nothing at the moment :)
+
+
+#### Jaret Griggs
+> ##### What I've completed:
+> - Created the page for Project Check in 3 and updated
+> ##### What I'm working on: 
+> - Trying to round up people's updates.
+> ##### What's causing delays:
+> - It's only 8 am. ;)
