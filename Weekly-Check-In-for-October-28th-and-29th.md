@@ -73,3 +73,12 @@
 > Student View of the project
 > ##### What's causing delays:
 > Papers and projects starting to be due
+
+
+#### Mackenzie Jones
+> ##### What I've completed:
+> - Updated database schema and wiki, no actual coding done.
+> ##### What I'm working on: 
+> - Nothing yet, going to start earliest on Thursday after midterm.
+> ##### What's causing delays:
+> - Roxing Lu Middy that's thursday, Lu assignment, and algorithms assignment
