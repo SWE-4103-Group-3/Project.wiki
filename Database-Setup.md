@@ -1,4 +1,13 @@
 # Database Setup
+## Cloud Database
+There is currently a MySQL server running in the cloud. If you want to use it, just replace the database settings in the application.properties file with these:
+```
+spring.jpa.hibernate.ddl-auto=update
+spring.datasource.url=jdbc:mysql://us-cdbr-iron-east-05.cleardb.net/heroku_aaa133e0f6368ce
+spring.datasource.username=b0adfa89b7aaff
+spring.datasource.password=9370c77f
+```
+*If you receive a max connections error, message Jacob on slack*
 ## Linux/macOS
 ### Download Run MySQL Installer
 Install MySQL. I used [this tutorial](https://www.if-not-true-then-false.com/2010/install-mysql-on-fedora-centos-red-hat-rhel/) but I skipped the "secure" part near the end. Make sure to change the root user password in MySQL. Create the Spring user `springuser` with password `password`
