@@ -22,3 +22,12 @@
 > - Started [SWE57](https://github.com/SWE-4103-Group-3/Project/issues/57)
 > ##### What's causing delays:
 > This week was crazy. Midterms and assignments were gating everything.
+
+#### Michael Walz
+> ##### What I've completed:
+> - reviewed [SWE50](https://github.com/SWE-4103-Group-3/Project/pull/59), merged
+> - looked through all assigned issues and compiled a list of questions for Dr. MacIsaac regarding requirements.
+> ##### What I'm working on: 
+> - Reviewing [SWE67](https://github.com/SWE-4103-Group-3/Project/pull/67), PR created
+> ##### What's causing delays:
+> Waiting on Dr. MacIsaac's response to move forward on reveiw of [SWE67]
