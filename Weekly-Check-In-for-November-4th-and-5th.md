@@ -30,4 +30,4 @@
 > ##### What I'm working on: 
 > - Reviewing [SWE67](https://github.com/SWE-4103-Group-3/Project/pull/67), PR created
 > ##### What's causing delays:
-> Waiting on Dr. MacIsaac's response to move forward on reveiw of [SWE67]
+> Waiting on Dr. MacIsaac's response to move forward on reveiw of [SWE67](https://github.com/SWE-4103-Group-3/Project/pull/67)
