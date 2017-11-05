@@ -1,0 +1,23 @@
+## Formatting: 
+#### "Name" 
+> ##### What I've completed: 
+> (If not completed, write "what I've been doing" instead)
+> ##### What I'm working on: 
+> (If you haven't completed yet, state the next few steps you'll be taking to get you closer to completion)
+> ##### What's causing delays:
+> State anything that's been a hindrance. 
+
+## General rules:
+- Give as much detail as possible but be concise, just as you would in a stand-up
+- If a hindrance lies with another member, your first course of action is to mention it to them before writing your update.
+- Remember that it's not a waste of time to state that you haven't completed or been working on anything. Everybody is busy with classes and it's possible some work may need to be shifted. 
+- And finally, Talk to your Scrum Master if there's anything serious going on. They're here to help re-assign work and resolve conflicts.
+
+## Updates - October 28th/29th:
+#### Brandon Richardson
+> ##### What I've completed:
+> - [SWE55](https://github.com/SWE-4103-Group-3/Project/pull/66), merged
+> ##### What I'm working on: 
+> - Began work on [SWE5](https://github.com/SWE-4103-Group-3/Project/issues/5) today. Hoping to have that wrapped up by EOD. Once I'm done, I will probably hop on another issue.
+> ##### What's causing delays:
+> This week was crazy. Midterms and assignments were gating everything.
