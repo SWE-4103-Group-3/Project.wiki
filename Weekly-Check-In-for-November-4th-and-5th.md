@@ -18,6 +18,6 @@
 > ##### What I've completed:
 > - [SWE55](https://github.com/SWE-4103-Group-3/Project/pull/66), merged
 > ##### What I'm working on: 
-> - Began work on [SWE5](https://github.com/SWE-4103-Group-3/Project/issues/5) today. Hoping to have that wrapped up by EOD. Once I'm done, I will probably hop on another issue.
+> - Began work on [SWE5](https://github.com/SWE-4103-Group-3/Project/issues/5) today. PR is current up [here](https://github.com/SWE-4103-Group-3/Project/pull/67), but I am going to write a couple of tests. Once I'm done, I will probably hop on another issue.
 > ##### What's causing delays:
 > This week was crazy. Midterms and assignments were gating everything.
