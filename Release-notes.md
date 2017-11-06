@@ -20,6 +20,7 @@ This marks the first public release of the attendance tracker project for SWE410
 - https://github.com/SWE-4103-Group-3/Project/issues/8
   - Users with the Instructor role can now create a course with parameters such as: Course Name, Section, Start and End date, and the row and column sizes for the seating grid. 
 - https://github.com/SWE-4103-Group-3/Project/issues/50
+  - Users can now sign up and log in as either a Instructor or Student.  This allows for role specific access to certain functionality, such as only Instructor logins can create courses.
     - https://github.com/SWE-4103-Group-3/Project/issues/42 (child of issue 50)
     - https://github.com/SWE-4103-Group-3/Project/issues/17 (child of issue 50)
 
