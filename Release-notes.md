@@ -26,3 +26,5 @@ This marks the first public release of the attendance tracker project for SWE410
 #### Bug Fixes:
 - https://github.com/SWE-4103-Group-3/Project/issues/39
 - https://github.com/SWE-4103-Group-3/Project/issues/52
+
+#### Known Issues:
