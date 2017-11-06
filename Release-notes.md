@@ -2,7 +2,7 @@
 This marks the first public release of the attendance tracker project for SWE4103 Group 3
 
 ### Release Information:
-- Release: Release Version 2.0
+- Release: V2.0.0-alpha
 - Code Name: ???
 - Release Date: 26/10/2017
 - Contributors: - 
