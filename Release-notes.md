@@ -17,7 +17,6 @@ This marks the first public release of the attendance tracker project for SWE410
   - User can now access a new view specific to the student role.
 - https://github.com/SWE-4103-Group-3/Project/issues/22
   - Users with the Instructor role can now edit their seating template.  This makes it possible to modify the type of seats between: Open, Closed, and Reservable.
-- https://github.com/SWE-4103-Group-3/Project/issues/7
 - https://github.com/SWE-4103-Group-3/Project/issues/8
 - https://github.com/SWE-4103-Group-3/Project/issues/19
 - https://github.com/SWE-4103-Group-3/Project/issues/50
