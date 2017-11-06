@@ -31,3 +31,11 @@
 > - Reviewing [SWE67](https://github.com/SWE-4103-Group-3/Project/pull/67), PR created
 > ##### What's causing delays:
 > Waiting on Dr. MacIsaac's response to move forward on reveiw of [SWE67](https://github.com/SWE-4103-Group-3/Project/pull/67)
+
+#### Mackenzie Toner
+> ##### What I've completed:
+> - Nothing so far, started review on [SWE5](https://github.com/SWE-4103-Group-3/Project/issues/5), but Brandon said he's writing tests so the review won't be done until he is
+> ##### What I'm working on: 
+> - Working on course form validation at the moment, and the going to start changes from our demo
+> ##### What's causing delays:
+> - Midterms and assignments in other courses, the usual
