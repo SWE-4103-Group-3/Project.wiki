@@ -39,3 +39,12 @@
 > - Working on course form validation at the moment, and the going to start changes from our demo
 > ##### What's causing delays:
 > - Midterms and assignments in other courses, the usual
+
+
+#### Dylan Steen
+> ##### What I've completed:
+> Started work with Mackenzie Jones on [SWE63](https://github.com/SWE-4103-Group-3/Project/issues/63), backend for edit case works currently but frontend needs work
+> ##### What I'm working on: 
+> - Improving frontend for edit and adding delete case
+> ##### What's causing delays:
+> - Finished last big midterm on Thursday, starting to have a bit more free time
