@@ -56,3 +56,11 @@
 > - Still working with Josh to finish the issue!
 > ##### What's causing delays:
 > - Other commitments & a database that has been acting strange
+
+#### Joshua Kirby
+> ##### What I've worked on:
+> worked with Jacob on with [SWE43](/SWE-4103-Group-3/Project/issues/43)
+> ##### What I'm working on: 
+> - continuing work with Jacob on the issue
+> ##### What's causing delays:
+> - Other commitments & DB connection problems
