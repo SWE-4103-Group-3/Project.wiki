@@ -10,6 +10,7 @@ This marks the first public release of the attendance tracker project for SWE410
 ### Issues Addressed:
 #### Features:
 - https://github.com/SWE-4103-Group-3/Project/issues/4
+  - User experience is now differentiated based upon user type
 - https://github.com/SWE-4103-Group-3/Project/issues/36
 - https://github.com/SWE-4103-Group-3/Project/issues/35
 - https://github.com/SWE-4103-Group-3/Project/issues/22
