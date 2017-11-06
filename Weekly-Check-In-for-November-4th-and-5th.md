@@ -48,3 +48,11 @@
 > - Improving frontend for edit and adding delete case
 > ##### What's causing delays:
 > - Finished last big midterm on Thursday, starting to have a bit more free time
+
+#### Jacob Smith
+> ##### What I've completed:
+> Started working with Josh on [SWE43](/SWE-4103-Group-3/Project/issues/43)
+> ##### What I'm working on: 
+> - Still working with Josh to finish the issue!
+> ##### What's causing delays:
+> - Other commitments & a database that has been acting strange
