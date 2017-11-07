@@ -13,7 +13,7 @@
 - Remember that it's not a waste of time to state that you haven't completed or been working on anything. Everybody is busy with classes and it's possible some work may need to be shifted. 
 - And finally, Talk to your Scrum Master if there's anything serious going on. They're here to help re-assign work and resolve conflicts.
 
-## Updates - October 28th/29th:
+## Updates - November 4th/5th:
 #### Brandon Richardson
 > ##### What I've completed:
 > - [SWE55](https://github.com/SWE-4103-Group-3/Project/pull/66), merged
@@ -48,6 +48,14 @@
 > - Improving frontend for edit and adding delete case
 > ##### What's causing delays:
 > - Finished last big midterm on Thursday, starting to have a bit more free time
+
+#### Mackenzie Jones
+> ##### What I've completed:
+> - Started  [SWE63](https://github.com/SWE-4103-Group-3/Project/issues/63). Works but needs polishing. Tried pushing it with Dylan so he could work on it but had some problems trying to merge.
+> ##### What I'm working on: 
+> - Improving front end for course edit.
+> ##### What's causing delays:
+> - Catching a break with workload, much more will be done.
 
 #### Jacob Smith
 > ##### What I've completed:
