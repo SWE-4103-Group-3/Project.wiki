@@ -12,6 +12,10 @@
 
 **A)**  The upper bound of rows and columns will match Dineen Auditorium specs + 5.
 
+**Q)** In template creation, should there be a character limit for Course Name and Section?
+
+**A)** Both the above mentioned fields will have a max length of 10.  A helpful prompt should also be included in course creation either in the input field, or error message.  Something along the lines of expecting - "i.e. SWE4103"  and "i.e. LecA, LecB, LabA, TutC"
+
 ### Issue #64
 **Q)**  The course creation form has the following fields:
 Course Name - String
