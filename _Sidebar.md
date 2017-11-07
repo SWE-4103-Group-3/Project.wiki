@@ -16,7 +16,8 @@
     - [Deployment](https://github.com/SWE-4103-Group-3/Project/wiki/Deployment)
     - [Code Style and Conventions](https://github.com/SWE-4103-Group-3/Project/wiki/Code-Style-and-Conventions)
 - Product Information:
-    - [PO Meetings](https://github.com/SWE-4103-Group-3/Project/wiki/PO-Meetings)
+    - [PO Meeting 1](https://github.com/SWE-4103-Group-3/Project/wiki/PO-Meetings)
+    - [PO Meeting 2](https://github.com/SWE-4103-Group-3/Project/wiki/PO-Meeting-2)
     - [Project Check-In 1](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Feedback-Check-In)
     - [Project Check-In 2](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-In-Number-2)
     - [Project Check-In 3](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-In-Number-3)
