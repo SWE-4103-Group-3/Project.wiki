@@ -10,3 +10,4 @@ Welcome to the Project wiki!
 - [Project Check-In 1](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Feedback-Check-In)
 - [Project Check-In 2](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-In-Number-2)
 - [Project Check-In 3](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-In-Number-3)
+- [Project Check-In 4](https://github.com/SWE-4103-Group-3/Project/wiki/Project-check-in-number-4)
