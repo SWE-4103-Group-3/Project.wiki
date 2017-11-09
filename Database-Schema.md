@@ -1,12 +1,12 @@
 ## Model
-![](https://i.imgur.com/3h9dkMw.png)
+![](https://i.imgur.com/9RixWqz.png)
 
 ## Descriptions
 #### `user`
 Determines view for the user, contains login information and an instructor flag.
 
-#### `user_sections`
-List of `sections` the student is enrolled in and the instructor is teaching, each `section` is part of a `course`.
+#### `user_course`
+List of `course` the student is enrolled in and the instructor is teaching.
 
 #### `absence`
 List of absences that happened.
