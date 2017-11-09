@@ -57,7 +57,7 @@ Here is the current file we are using:
 ```
 
 ### Appender
-The first thing defined is an appender. The two types of common appenders are console appenders and file appenders. For our project, a console appender is fine as we are not in a production environment.
+The first thing defined is an appender. The two types of common appenders are console appenders and file appenders. For our project, a console appender is fine as we are not in a production environment. One may specify as many appenders as they want, just make sure you give them different names.
 
 ### Logger
 Loggers specify the class and the logging level. They may also specify the specific appender to be used; however, this is not necessary as the `root` defines a console appender. This is how we can control what specific classes & levels are allowed to send information to the appenders. This is an amazing tool to use when debugging large projects. In this example, `debug` logging is turned on in the `CourseController` file.
