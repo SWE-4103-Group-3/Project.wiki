@@ -61,6 +61,8 @@ So we would often do something like: `assertTrue(num1 = num2)` or `assertNull(my
 
 When using our AssertJ, we always follow the same general format: `assertThat(something).isSomething` or `assertThat(something).hasSomething` or `assertThat(something).doesNotHaveSomething`, etc.  
 
-## What to take away from all these words
+## With Mock Users
+Since we use spring authentication, all of our endpoints are protected. Simple add the `@WithMockUser` tag before each test that needs authentication. By default, the user has a username `user` and password `password`.
 
+## What to take away from all these words
 Testing in SpringBoot is streamlined, especially with the technologies we're using. Everyone should be able to follow examples and plug their own desired functionality with little effort. Follow the examples and ask teammates for help and it should come easily.
