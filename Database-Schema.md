@@ -26,7 +26,7 @@ A seat must correspond to a seating plan.
 Stores the size of the grid, row_size*col_size `seats` are created upon `seat_plan` creation.
 
 #### `course`
-When made, 2 `seat_plans` should be made; one being the last one used, the other being the current in-use one.
+When made, 2 `course_sections` should be made; one being the last one used, the other being the current in-use one.
 Assumption: Professors can be different per section.
 
 #### `course_sections`
