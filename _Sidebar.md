@@ -9,12 +9,11 @@
     - [Testing in SpringBoot](https://github.com/SWE-4103-Group-3/Project/wiki/Testing-in-springboot)
     - [Templating with Twig](https://github.com/SWE-4103-Group-3/Project/wiki/Templating-with-Twig)
     - [Logging with Logback](/SWE-4103-Group-3/Project/wiki/Logging-with-Logback)
-    - [Deployment Guide](https://github.com/SWE-4103-Group-3/Project/wiki/Deployment-Guide)
 - Workflow:
     - [Ten Axioms of Productivity](https://github.com/SWE-4103-Group-3/Project/wiki/Ten-Axioms-of-Productivity)
     - [Defenition Of Done](https://github.com/SWE-4103-Group-3/Project/wiki/Definition-Of-Done)
     - [Workflow](https://github.com/SWE-4103-Group-3/Project/wiki/Workflow)
-    - [Deployment](https://github.com/SWE-4103-Group-3/Project/wiki/Deployment)
+    - [Deployment Guide](https://github.com/SWE-4103-Group-3/Project/wiki/Deployment-Guide)
     - [Code Style and Conventions](https://github.com/SWE-4103-Group-3/Project/wiki/Code-Style-and-Conventions)
 - Product Information:
     - [PO Meeting 1](https://github.com/SWE-4103-Group-3/Project/wiki/PO-Meeting-1)
