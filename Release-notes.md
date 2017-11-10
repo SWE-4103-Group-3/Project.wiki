@@ -3,7 +3,7 @@ This marks the first public release of the attendance tracker project for SWE410
 
 ### Release Information:
 - Release: V2.0.0-alpha
-- Code Name: ???
+- Code Name: Knack
 - Release Date: 26/10/2017
 - Contributors: - 
 
