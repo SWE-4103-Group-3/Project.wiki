@@ -30,3 +30,4 @@
     - [October 21st/22nd](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-October-21st-and-22nd)
     - [October 28th/29th](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-October-28th-and-29th)
     - [November 4th/5th](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-November-4th-and-5th)
+    - [November 11th/12th](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-November-11th-and-12th)
