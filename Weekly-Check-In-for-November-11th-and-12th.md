@@ -31,3 +31,14 @@
 > - Currently reviewing [SWE63](https://github.com/SWE-4103-Group-3/Project/pull/72) and [SWE43](https://github.com/SWE-4103-Group-3/Project/pull/71)
 > ##### What's causing delays:
 > I have the book report and seminar report to write up this week, so I won't be able to contribute very much until thursday-ish
+
+#### Michael Walz
+> ##### What I've completed:
+> - reviewed [SWE72](https://github.com/SWE-4103-Group-3/Project/pull/72), open
+> - reviewed [SWE71](https://github.com/SWE-4103-Group-3/Project/pull/71), open
+> - reviewed [SWE70](https://github.com/SWE-4103-Group-3/Project/pull/70), merged
+> - reviewed [SWE69](https://github.com/SWE-4103-Group-3/Project/pull/69), merged
+> ##### What I'm working on: 
+> - Nothing.
+> ##### What's causing delays:
+> - Nothing.
