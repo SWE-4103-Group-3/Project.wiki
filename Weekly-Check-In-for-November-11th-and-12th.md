@@ -21,3 +21,13 @@
 > * Merging develop into the SWE43-Student-Create branch to resolve merge conflicts
 > ##### What's causing delays:
 > * A research paper for another class!
+
+#### Brandon Richardson
+> ##### What I've completed:
+> - [SWE5](https://github.com/SWE-4103-Group-3/Project/pull/67), merged
+> - [SWE57](https://github.com/SWE-4103-Group-3/Project/pull/70), merged
+> - Reviewed [SWE60](https://github.com/SWE-4103-Group-3/Project/pull/69)
+> ##### What I'm working on: 
+> - Currently reviewing [SWE63](https://github.com/SWE-4103-Group-3/Project/pull/72) and [SWE43](https://github.com/SWE-4103-Group-3/Project/pull/71)
+> ##### What's causing delays:
+> I have the book report and seminar report to write up this week, so I won't be able to contribute very much until thursday-ish
