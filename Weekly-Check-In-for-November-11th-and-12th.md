@@ -42,3 +42,11 @@
 > - Nothing.
 > ##### What's causing delays:
 > - Nothing.
+
+#### Joshua Kirby 
+> ##### What I've completed: 
+> * created a MySQL server
+> ##### What I'm working on: 
+> * nothing
+> ##### What's causing delays:
+> * nothing
