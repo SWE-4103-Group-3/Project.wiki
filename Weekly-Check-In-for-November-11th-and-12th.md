@@ -50,3 +50,13 @@
 > * nothing
 > ##### What's causing delays:
 > * nothing
+
+
+#### Dylan Steen
+> ##### What I've completed: 
+> * resolved merge conflicts with Mackenzie's branch for [my PR](https://github.com/SWE-4103-Group-3/Project/pull/72)
+> ##### What I'm working on: 
+> * need to resolve merge conflicts with the two other branches that got merged in
+> ##### What's causing delays:
+> * the merge conflicts are complicated :( & operating systems. Should have conflicts resolved soon
+
