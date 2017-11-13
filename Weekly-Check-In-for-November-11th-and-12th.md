@@ -60,3 +60,11 @@
 > ##### What's causing delays:
 > * the merge conflicts are complicated :( & operating systems. Should have conflicts resolved soon
 
+#### Jaret Griggs
+> ##### What I've completed: 
+> * Posted the Check-in to the wiki
+> * Submitted the check-in to D2L
+> ##### What I'm working on: 
+> * Going to be part of the team to work on [SWE6](https://github.com/SWE-4103-Group-3/Project/issues/6)
+> ##### What's causing delays:
+> * I need to finish my book report, I've put it off a little too long. 
