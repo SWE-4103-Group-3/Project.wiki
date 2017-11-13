@@ -51,7 +51,6 @@
 > ##### What's causing delays:
 > * nothing
 
-
 #### Dylan Steen
 > ##### What I've completed: 
 > * resolved merge conflicts with Mackenzie's branch for [my PR](https://github.com/SWE-4103-Group-3/Project/pull/72)
@@ -68,3 +67,11 @@
 > * Going to be part of the team to work on [SWE6](https://github.com/SWE-4103-Group-3/Project/issues/6)
 > ##### What's causing delays:
 > * I need to finish my book report, I've put it off a little too long. 
+
+#### Mackenzie Jones
+> ##### What I've completed: 
+> * reviewed [SWE69](https://github.com/SWE-4103-Group-3/Project/pull/69)
+> ##### What I'm working on: 
+> * Nothing
+> ##### What's causing delays:
+> * Dylan's working on merge conflicts without me because there are so many of them and they're complicated. I'm also only working on the book review and a small group project with another class, so I should be able to get more done this week.
