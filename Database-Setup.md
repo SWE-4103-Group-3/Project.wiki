@@ -8,6 +8,14 @@ spring.datasource.username=b0adfa89b7aaff
 spring.datasource.password=9370c77f
 ```
 *If you receive a max connections error, message Jacob on slack*
+
+or use Josh's hosted MySql server:
+```
+spring.jpa.hibernate.ddl-auto=update
+spring.datasource.url=jdbc:mysql://swe4013db.joshuakirby.ca:3306/tracker
+spring.datasource.username=tracker
+spring.datasource.password=swe4013
+```
 ## Linux/macOS
 ### Download Run MySQL Installer
 Install MySQL. I used [this tutorial](https://www.if-not-true-then-false.com/2010/install-mysql-on-fedora-centos-red-hat-rhel/) but I skipped the "secure" part near the end. Make sure to change the root user password in MySQL. Create the Spring user `springuser` with password `password`
