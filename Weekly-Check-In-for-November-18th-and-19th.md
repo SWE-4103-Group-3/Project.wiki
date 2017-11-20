@@ -21,3 +21,11 @@
 > Finishing take attendance
 > ##### What's causing delays:
 > Lot's of other course work.
+#### Jacob Smith
+> ##### What I've completed: 
+> - [SWE76](/SWE-4103-Group-3/Project/issues/76) with Jaret & Mike
+> - Merged branches for [SWE75](/SWE-4103-Group-3/Project/issues/75) and [SWE76](/SWE-4103-Group-3/Project/issues/76) with Mackenzie J
+> ##### What I'm working on: 
+> Going to open a PR for the attendance branches
+> ##### What's causing delays:
+> Nothing really!
