@@ -22,6 +22,7 @@
     - [Project Check-In 2](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-In-Number-2)
     - [Project Check-In 3](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-In-Number-3)
     - [Project Check-In 4](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-in-Number-4)
+    - [Project Check-In 5](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-In-Number-5)
     - [Release History](https://github.com/SWE-4103-Group-3/Project/wiki/Release-History)
     - [Release Notes](https://github.com/SWE-4103-Group-3/Project/wiki/Release-notes)
     - [Requirements](https://github.com/SWE-4103-Group-3/Project/wiki/Requirements)
