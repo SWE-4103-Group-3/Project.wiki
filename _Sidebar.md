@@ -24,7 +24,8 @@
     - [Project Check-In 4](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-in-Number-4)
     - [Project Check-In 5](https://github.com/SWE-4103-Group-3/Project/wiki/Project-Check-In-Number-5)
     - [Release History](https://github.com/SWE-4103-Group-3/Project/wiki/Release-History)
-    - [Release Notes](https://github.com/SWE-4103-Group-3/Project/wiki/Release-notes)
+    - [Initial Release Notes](https://github.com/SWE-4103-Group-3/Project/wiki/Release-notes)
+    - [Final Release Notes](https://github.com/SWE-4103-Group-3/Project/wiki/Final-Release)
     - [Requirements](https://github.com/SWE-4103-Group-3/Project/wiki/Requirements)
 - Weekly Updates:
     - [October 14th/15th](https://github.com/SWE-4103-Group-3/Project/wiki/Weekly-Check-In-for-October-14th-and-15th)
